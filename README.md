@@ -6,7 +6,7 @@
 
 <br>
 
-<p><picture><source media="(prefers-reduced-motion: reduce)" srcset="board/17bc65a877e5-still.svg"><img src="board/17bc65a877e5.svg" width="100%" align="top" alt="A circuit board assembles itself and shows the last 26 weeks on GitHub, one lamp for each day. An oscilloscope is connected to it. It draws a heartbeat and a drone, then decodes the date of the last push."></picture></p>
+<p><picture><source media="(prefers-reduced-motion: reduce)" srcset="board/716baaad77b3-still.svg"><img src="board/716baaad77b3.svg" width="100%" align="top" alt="A circuit board assembles itself and shows the last 26 weeks on GitHub, one lamp for each day. An oscilloscope is connected to it. It draws a heartbeat and a drone, then decodes the date of the last push."></picture></p>
 
 [Put your GitHub name on the display](https://github.com/MoHadiShibli/MoHadiShibli/issues/new?title=Put+my+name+on+the+display&body=Press+Create+and+your+GitHub+name+runs+across+the+display+about+a+minute+later%2C+for+everyone+who+visits.)
 
